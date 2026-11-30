@@ -13,6 +13,8 @@ image: ./day25.jpg
 🐶 #30MillionsdAmis #FrenchSlop
 Also works for: D7-10 min map, D10-prompting only, D19-Smell, D22-(pee) Projection, D27-New tool
 
+Mirza ! C'est quoi cette carte !
+
 {: .center }
 ![](./day25.jpg){:width="550px"}{: .fullscreen }    
 

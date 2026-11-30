@@ -13,7 +13,7 @@ image: ./day20.gif
  💡 Le saviez-vous ? En simplifiant la France avec l'algorithme de Visvalingam–Whyatt (dit de la surface effective) on obtient un hexagone "presque" régulier. 
 
 {: .center }
-![](./day20.jpg){:width="550px"}{: .fullscreen }    
+![](./day20.gif){:width="550px"}{: .fullscreen }    
 [Voir la carte en ligne](https://macarte.ign.fr/carte/3Ni6nX/France-Hexagonale){:target="macarte"}
 
 {: .center }

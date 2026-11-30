@@ -21,7 +21,8 @@ Représentation d'une carte statistique sous forme de vitrail. Etape 1 : faire u
 ![](./day19.jpg){:width="550px"}{: .fullscreen }    
 [Voir la carte en ligne](https://macarte.ign.fr/carte/ezm2BP/En-odeur-de-Saintete){:target="macarte"}
 
-🎁 🌈 En bonus quelques géo-vitraux 🌈
+{: .center }
+🎁 🌈 En bonus quelques géo-vitraux 🌈   
 ![](./day19.1.jpg){:width="275px"}{: .fullscreen }
 ![](./day19.2.jpg){:width="275px"}{: .fullscreen }
 ![](./day19.3.jpg){:width="275px"}{: .fullscreen }

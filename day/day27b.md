@@ -20,6 +20,7 @@ Réalisation : Ombrage IGN, Image to ASCII [asciiart.eu](https://www.asciiart.eu
 
 {: .center }
 ![](./day27b.png){:width="550px"}{: .fullscreen }    
+![](./day27b.jpg){:width="550px"}{: .fullscreen }    
 
 {: .center }
 [![](https://upload.wikimedia.org/wikipedia/commons/5/5a/X_icon_2.svg){:width="40px"}](https://x.com/jmviglino/status/2126224509187580221) - [![](https://upload.wikimedia.org/wikipedia/commons/7/7a/Bluesky_Logo.svg){:width="40px"}](https://bsky.app/profile/jmviglino.bsky.social/post/3n3bztngifs2u) - [![](https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg){:width="40px"}](https://www.linkedin.com/posts/jean-marc-viglino-87826b14b_30daymapchallenge-asciiabrart-maps-ugcPost-7530919658502356992-c-GW/)

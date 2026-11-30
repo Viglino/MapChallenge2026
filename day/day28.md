@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /day28-feeling
-title: Day28: Feeling 
+title: Day28 - Feeling 
 nav_order: 28
 parent: 30DayMapChallenge 2026
 author: Viglino

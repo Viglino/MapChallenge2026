@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /day19-smell
-title: Day19: Senses - Smell 
+title: Day19 - Senses-Smell
 nav_order: 19
 parent: 30DayMapChallenge 2026
 author: Viglino

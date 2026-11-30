@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /day20-hexagons
-title: Day20 : Hexagons 
+title: Day20 - Hexagons 
 nav_order: 20
 parent: 30DayMapChallenge 2026
 author: Viglino

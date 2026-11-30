@@ -1,7 +1,7 @@
 ---
 layout: default
 permalink: /day25-isthisamap
-title: Day25: Is this a map? 
+title: Day25 - Is this a map? 
 nav_order: 25
 parent: 30DayMapChallenge 2026
 author: Viglino

@@ -1,8 +1,8 @@
 ---
 layout: default
 permalink: /day27b-newtool
-title: Day27: New tool 
-nav_order: 28
+title: Day27 - New tool 
+nav_order: 27
 parent: 30DayMapChallenge 2026
 author: Viglino
 date: 2026-11-27

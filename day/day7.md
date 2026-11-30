@@ -15,6 +15,8 @@ Que fait-on en 10 minutes ? ⏱️
 🎭 La réponse avec 8 personnages… totalement fictifs, depuis le 73 avenue de Paris, à Saint-Mandé !   
 (participation avec [IGN](https://www.ign.fr/mag/30-daymapchallenge-2026)).
 
+Présentation sous forme d'isochrones en fonction des capacités/intérêts des différents personnages d'un jeu de rôle cartographique.
+
 {: .center }
 ![](./day7.1.jpg){:width="550px"}{: .fullscreen }    
 ![](./day7.2.jpg){:width="550px"}{: .fullscreen }    
